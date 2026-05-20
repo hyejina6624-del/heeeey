@@ -1,0 +1,6 @@
+{
+  "name": "Dreelio",
+  "description": "A high-fidelity landing page for freelancers to run their freelance business like a pro. Featuring beautiful dashboards, micro-interactions, responsive pricing tiers, and modern typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
